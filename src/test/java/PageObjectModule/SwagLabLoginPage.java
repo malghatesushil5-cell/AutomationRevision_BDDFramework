@@ -22,16 +22,16 @@ public class SwagLabLoginPage
    }
 
 
-   public void setUserName(String standard_user)
+   public void setUserName(String un)
    {
-     userName.sendKeys(standard_user);
+     userName.sendKeys(un);
    }
-   public void setPassword(String secret_sauce)
+   public void setPassword(String psw)
    {
-       password.sendKeys(secret_sauce);
+       password.sendKeys(psw);
    }
    public void setLogin()
    {
-       login.sendKeys();
+       login.click();
    }
 }
